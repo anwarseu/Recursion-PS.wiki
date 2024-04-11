@@ -1,1 +1,24 @@
-Welcome to the Recursion-PS wiki!
+
+<img width="1231" alt="1" src="https://github.com/anwarseu/Recursion-PS/assets/16984558/212875bc-1c07-4ba5-80ad-82ded5a640a3">
+<img width="1227" alt="2" src="https://github.com/anwarseu/Recursion-PS/assets/16984558/0c225e08-2ecc-426d-af74-e0b48b0966bc">
+<img width="1255" alt="3" src="https://github.com/anwarseu/Recursion-PS/assets/16984558/9555a71a-2632-45fc-96df-438f5e5350fb">
+<img width="1103" alt="4" src="https://github.com/anwarseu/Recursion-PS/assets/16984558/701a271f-6182-472a-9c77-f4df6725d7cf">
+<img width="1082" alt="5" src="https://github.com/anwarseu/Recursion-PS/assets/16984558/863950bb-0718-45d0-8674-b8dd01d09fbe">
+<img width="1052" alt="6" src="https://github.com/anwarseu/Recursion-PS/assets/16984558/e778fb46-2a11-4ffb-ab3f-bf77d2da63af">
+<img width="500" alt="7" src="https://github.com/anwarseu/Recursion-PS/assets/16984558/c4110b86-6fb9-4f34-aa7a-866d22e02e9f">
+<img width="836" alt="8" src="https://github.com/anwarseu/Recursion-PS/assets/16984558/1ae976f6-5149-4306-a6db-11eed51ee973">
+<img width="876" alt="9" src="https://github.com/anwarseu/Recursion-PS/assets/16984558/422d2f62-5a9b-460e-9bce-364c19cb9c41">
+<img width="892" alt="10" src="https://github.com/anwarseu/Recursion-PS/assets/16984558/6ec8ecec-4406-4e86-9738-d2e7c139bb14">
+<img width="1010" alt="11" src="https://github.com/anwarseu/Recursion-PS/assets/16984558/7b6080cf-6274-4153-b41a-1f3542ffcebd">
+<img width="1093" alt="12" src="https://github.com/anwarseu/Recursion-PS/assets/16984558/4cac9637-24f4-42ee-b78f-d8799667a0ed">
+<img width="1177" alt="13" src="https://github.com/anwarseu/Recursion-PS/assets/16984558/1f557844-b66e-4e99-9e78-4aa43468aac0">
+<img width="953" alt="14" src="https://github.com/anwarseu/Recursion-PS/assets/16984558/99714cee-d3c7-47f4-bf19-8bba5799f6ea">
+<img width="951" alt="15" src="https://github.com/anwarseu/Recursion-PS/assets/16984558/1742e739-a543-478e-8f1b-a25431ecc01f">
+<img width="900" alt="16" src="https://github.com/anwarseu/Recursion-PS/assets/16984558/8df821ff-12ac-49db-9735-9603966fc074">
+<img width="1086" alt="17" src="https://github.com/anwarseu/Recursion-PS/assets/16984558/0b4aaeb9-661d-4f10-bc60-976a7e0dc54c">
+<img width="903" alt="18" src="https://github.com/anwarseu/Recursion-PS/assets/16984558/a254d7ed-d3cd-435e-bb41-8b9a5790463a">
+<img width="1133" alt="19" src="https://github.com/anwarseu/Recursion-PS/assets/16984558/c5f1f78e-df02-4eb1-81ab-cbfdce37d9ef">
+<img width="1027" alt="20" src="https://github.com/anwarseu/Recursion-PS/assets/16984558/efca8dc5-1255-4e27-874a-e9760e526fc2">
+<img width="710" alt="21" src="https://github.com/anwarseu/Recursion-PS/assets/16984558/683697a6-8f6c-4092-9d5d-761bc0dc3196">
+<img width="867" alt="22" src="https://github.com/anwarseu/Recursion-PS/assets/16984558/428f1142-f87f-4572-9d5b-ff4d9647d663">
+<img width="943" alt="23" src="https://github.com/anwarseu/Recursion-PS/assets/16984558/4ed49f1b-008d-49d9-8274-60deefc62192">
